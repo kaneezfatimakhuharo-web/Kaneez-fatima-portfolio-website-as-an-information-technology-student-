@@ -6,3 +6,4 @@ Based in Pakistan
 HTML CSS Basic JavaScript & Cloud Computing.
 ## projects
 Projects: Available upon request
+[Download my CV](Kaneez_Fatima_CV.pdf)
